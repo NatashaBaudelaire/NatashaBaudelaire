@@ -1,7 +1,7 @@
 ## Natasha Baudelaire
 
 
-</a> <a href="https://www.linkedin.com/in/Natasha-Baudelaire/" target="_blank">
+</a> <a href="https:[//www.linkedin.com/in/Natasha-Baudelaire](https://www.linkedin.com/in/natasha-baudelaire/)/" target="_blank">
   <img alt="LinkedIn" src="https://img.shields.io/badge/Natasha%20Baudelaire-B35C7D?style=flat-square&logo=linkedin&logoColor=FFFFFF"/>
 </a> <a href="mailto:hello.natashabaudelaire@gmail.com">
   <img alt="Gmail" src="https://img.shields.io/badge/hello.natashabaudelaire%40gmail.com-B35C7D?style=flat-square&logo=gmail&logoColor=FFFFFF"/>
